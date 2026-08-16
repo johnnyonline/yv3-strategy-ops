@@ -12,3 +12,10 @@
 [submodule "lib/tokenized-strategy-periphery"]
 	path = lib/tokenized-strategy-periphery
 	url = https://github.com/yearn/tokenized-strategy-periphery
+[submodule "lib/tokenized-cctp"]
+	path = lib/tokenized-cctp
+	url = https://github.com/Schlagonia/tokenized-cctp.git
+	branch = feat/oft-bridge-strategy
+[submodule "lib/tokenized-looper"]
+	path = lib/tokenized-looper
+	url = https://github.com/Schlagonia/tokenized-looper.git
