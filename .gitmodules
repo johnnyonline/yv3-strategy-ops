@@ -19,3 +19,7 @@
 [submodule "lib/tokenized-looper"]
 	path = lib/tokenized-looper
 	url = https://github.com/Schlagonia/tokenized-looper.git
+[submodule "lib/lender-borrower"]
+	path = lib/lender-borrower
+	url = https://github.com/Schlagonia/lender-borrower.git
+	branch = settles
