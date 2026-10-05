@@ -12,6 +12,7 @@ remappings = [
     "forge-std/=lib/forge-std/src/",
     "@tokenized-strategy/=lib/tokenized-strategy/src/",
     "@periphery/=lib/tokenized-strategy-periphery/src/",
+    "@yearn-vaults/=lib/tokenized-strategy-periphery/lib/yearn-vaults-v3/contracts/",
     "lender-borrower/=lib/lender-borrower/src/",
     "lib/lender-borrower/:@openzeppelin/=lib/lender-borrower/lib/openzeppelin-contracts/",
     "lib/lender-borrower/:@tokenized-strategy/=lib/lender-borrower/lib/tokenized-strategy/src/",
