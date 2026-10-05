@@ -26,8 +26,11 @@ contract TKSRelayerMulticall is Multicall {
     // Constructor
     // ===============================================================
 
-    constructor() {
-        owner = msg.sender;
+    /// @param _owner The owner
+    constructor(
+        address _owner
+    ) {
+        owner = _owner;
     }
 
     // ===============================================================

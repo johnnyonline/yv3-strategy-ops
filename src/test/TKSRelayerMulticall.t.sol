@@ -34,7 +34,7 @@ contract TKSRelayerMulticallTest is Test {
         vm.selectFork(vm.createFork(vm.envString("ETH_RPC_URL"), _blockNumber));
 
         // Deploy, set the keeper, then hand over to the SMS
-        multicaller = new TKSRelayerMulticall();
+        multicaller = new TKSRelayerMulticall(address(this));
         multicaller.setKeeper(keeper, true);
         multicaller.setOwner(SMS);
 
