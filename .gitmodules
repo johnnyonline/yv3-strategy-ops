@@ -14,8 +14,8 @@
 	url = https://github.com/yearn/tokenized-strategy-periphery
 [submodule "lib/tokenized-cctp"]
 	path = lib/tokenized-cctp
-	url = https://github.com/Schlagonia/tokenized-cctp.git
-	branch = feat/oft-bridge-strategy
+	url = https://github.com/johnnyonline/tokenized-cctp.git
+	branch = master
 [submodule "lib/tokenized-looper"]
 	path = lib/tokenized-looper
 	url = https://github.com/Schlagonia/tokenized-looper.git
@@ -23,3 +23,6 @@
 	path = lib/lender-borrower
 	url = https://github.com/Schlagonia/lender-borrower.git
 	branch = settles
+[submodule "lib/tokenized-morpho-vaultv2-lender"]
+	path = lib/tokenized-morpho-vaultv2-lender
+	url = https://github.com/tapired/tokenized-morpho-vaultv2-lender

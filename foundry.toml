@@ -18,6 +18,16 @@ remappings = [
     "lib/lender-borrower/:@tokenized-strategy/=lib/lender-borrower/lib/tokenized-strategy/src/",
     "lib/lender-borrower/:@periphery/=lib/lender-borrower/lib/tokenized-strategy-periphery/src/",
     "lib/lender-borrower/:forge-std/=lib/lender-borrower/lib/forge-std/src/",
+    "tokenized-cctp/=lib/tokenized-cctp/src/",
+    "lib/tokenized-cctp/:@openzeppelin/=lib/tokenized-cctp/lib/openzeppelin-contracts/",
+    "lib/tokenized-cctp/:@tokenized-strategy/=lib/tokenized-cctp/lib/tokenized-strategy/src/",
+    "lib/tokenized-cctp/:@periphery/=lib/tokenized-cctp/lib/tokenized-strategy-periphery/src/",
+    "lib/tokenized-cctp/:forge-std/=lib/tokenized-cctp/lib/forge-std/src/",
+    "morpho-v2-lender/=lib/tokenized-morpho-vaultv2-lender/src/",
+    "lib/tokenized-morpho-vaultv2-lender/:@openzeppelin/=lib/tokenized-morpho-vaultv2-lender/lib/openzeppelin-contracts/",
+    "lib/tokenized-morpho-vaultv2-lender/:@tokenized-strategy/=lib/tokenized-morpho-vaultv2-lender/lib/tokenized-strategy/src/",
+    "lib/tokenized-morpho-vaultv2-lender/:@periphery/=lib/tokenized-morpho-vaultv2-lender/lib/tokenized-strategy-periphery/src/",
+    "lib/tokenized-morpho-vaultv2-lender/:forge-std/=lib/tokenized-morpho-vaultv2-lender/lib/forge-std/src/",
 ]
 
 # See more config options https://github.com/foundry-rs/foundry/tree/master/config
